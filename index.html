@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Checkout Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="checkout-container">
+        <h2>Shopping Cart Summary</h2>
+        
+        <section class="cart-items">
+            <div class="item">
+                <span>🎧 Wireless Headphones (x1)</span>
+                <strong>₹2500</strong>
+            </div>
+            <div class="item">
+                <span>🖱️ Wireless Mouse (x2)</span>
+                <strong>₹1600</strong>
+            </div>
+            <div class="item">
+                <span>⌨️ Mechanical Keyboard (x1)</span>
+                <strong>₹4500</strong>
+            </div>
+        </section>
+
+        <section class="coupon-section">
+            <label for="couponInput">Have a Coupon?</label>
+            <input type="text" id="couponInput" placeholder="Enter coupon code (e.g. SAVE500)">
+        </section>
+
+        <button id="checkoutBtn">Generate Invoice</button>
+
+        <section id="invoiceOutput" class="invoice-box hidden">
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
